@@ -1,0 +1,6 @@
+{
+  "name": "청주대학교",
+  "description": "청주대학교 단과대학 안내, 입학 안내, 공지사항 및 캠퍼스 라이프 종합 포털 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
